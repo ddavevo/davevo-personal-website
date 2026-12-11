@@ -44,7 +44,7 @@ const sectionNames = ["Context", "End Product", "Decisions", "Strategy", "Reflec
 
 <BaseLayout title="MaxMic">
     <CaseStudyHero
-        heroMediaUrl="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-hero"
+        heroMediaUrl="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-performance-pics"
         caseStudyTitle="MaxMic: A concept-to-launch, cross-disciplinary activation redefining creative community on campus"
         logisticItems={[
             ["Brand Director"],
@@ -62,13 +62,8 @@ const sectionNames = ["Context", "End Product", "Decisions", "Strategy", "Reflec
         <div class="main-container">
             <CaseStudySection sectionName={sectionNames[0]} num={1}> <!--Context-->
 
-                <article class="extra-space"> <!-- Birth of MaxMic -->
+                <article> <!-- Birth of MaxMic -->
                     <h2>The birth of <i>MaxMic</i></h2>
-
-                    <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%" style="margin-bottom: var(--space-xl);">
-                        <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-performance-pics.mp4" type="video/mp4"/>
-                        <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-performance-pics.webm" type="video/webm"/>
-                    </video>
                     <hr>
                     <p>
                         Maximalist Magazine launched MaxMic, a cross-disciplinary open mic to bring fragmented creative communities on campus together into a shared experience.
@@ -95,58 +90,35 @@ const sectionNames = ["Context", "End Product", "Decisions", "Strategy", "Reflec
                     </Insight>
                     
                 </article>
-
-                <article class="extra-space">
-                    <p class="subtitle"> Problem </p>
-                    <h3>
-                        Maximalist Magazine struggled to grow beyond a niche audience.
-                    </h3>
-                    <p>
-                        Our existing programs (like workshops and print releases) were easy to run, but started to feel saturated as creative interests on campus evolved. They weren’t attracting new creatives or building the momentum needed to meaningfully grow and retain our community.
-                    </p>
-                </article>
-
-                <article>
-                    <p class="subtitle">Why does this matter culturally?</p>
-                    <h3>
-                        Newer creative orgs found major success with more social and experience-driven spaces.
-                    </h3>
-                    <picture>
-                        <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/competitor-analysis-peer-orgs.webp">
-                        <img loading="lazy" alt="Criticisms about creative AI tools" data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/competitor-analysis-peer-orgs.png">
-                    </picture>
-                    <hr>
-                    <p>
-                        A new wave of student orgs rapidly gained general student body interest through social & experiential events. Students weren’t just looking to consume content, but they wanted to participate, connect, and be part of something. 
-                    </p>
-                </article>
-
-                <article class="extra-space">
-                    <Insight theme="pain">
-                        <div>
-                            <p><b>However, discovery was still fragmented</b></p>
-                            <p>
-                                People were engaging deeply in their niche, but there were few opportunities to experience different forms of creativity outside of their circle.
-                            </p>
-                        </div>
-                    </Insight>
-                </article>
-
-                <article>
-                    <p class="subtitle">The Gap</p>
-                    <blockquote>
-                        <h4>
-                            Creative communities didn’t lack interest; they lacked overlap. What if one event could turn separate creative experiences into a collective moment?
-                        </h4>
-                    </blockquote>
-                </article>
                 
             </CaseStudySection>
 
             <CaseStudySection sectionName={sectionNames[1]} num={2}> <!-- Design -->
-                <article> <!-- Execution -->
-                    <h2>Executing the MaxMic campaign!</h2>
-                </article>
+                <h2>Executing the MaxMic campaign!</h2>
+                
+                <MediaWrapper> <!-- MaxMic Phamplet -->
+                    <picture style="margin-bottom: 0;">
+                        <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-phamplet.webp">
+                        <img style="margin-bottom: 0;" loading="lazy" alt="Criticisms about creative AI tools" data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-phamplet.png">
+                    </picture>
+                </MediaWrapper>
+
+                <MediaWrapper>
+                        <Columns>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-musings-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-comforttone-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-tokens-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-auburnite-teaser.mp4" type="video/mp4"/>
+                            </video>
+                        </Columns>
+                    </MediaWrapper>
 
                 <MediaWrapper> <!-- Cryptic teaser + performer teasers -->
                     <Columns>
@@ -230,31 +202,30 @@ const sectionNames = ["Context", "End Product", "Decisions", "Strategy", "Reflec
             </CaseStudySection>
 
             <CaseStudySection sectionName={sectionNames[2]} num={3}> <!-- Design Decisions -->
-                <article class="extra-space"> <!-- MaxMic brand -->
+                <article> <!-- MaxMic brand -->
                     <h2>Defining the MaxMic brand</h2>
-                    
-                    <p class="subtitle">Creative Direction</p>
-                    <h3>Capturing energy, creativity, and spectacle!</h3>
-
-                    <MediaWrapper> <!-- MaxMic Phamplet -->
-                        <picture style="margin-bottom: 0;">
-                            <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-phamplet.webp">
-                            <img style="margin-bottom: 0;" loading="lazy" alt="Criticisms about creative AI tools" data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-phamplet.png">
-                        </picture>
-                    </MediaWrapper>
-
-                    <hr>
                     <p>
                         The design team and I established a bold, high-contrast palette (purple + orange) to stand apart visually from peer organizations while extending the base Maximalist brand.
                     </p>
-                </article>
+                    <hr>
+                    
+                  <MediaWrapper>
+                        <Columns>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-musings-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-comforttone-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-tokens-teaser.mp4" type="video/mp4"/>
+                            </video>
+                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
+                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-auburnite-teaser.mp4" type="video/mp4"/>
+                            </video>
+                        </Columns>
+                    </MediaWrapper>
 
-                <article class="extra-space"> <!-- Challenge -->
-                    <p class="subtitle">Challenge</p>
-                    <h3>A visual design system, but also not a "system"</h3>
-                    <p>
-                        Maximalism for us meant variation, imperfection, individuality—and not repeating oneself. Of course, this is something that doesn’t lend well to a traditional design system that hinges on making every asset reusable. 
-                    </p>
                 </article>
 
                 <article> <!-- Design Decisions -->
@@ -281,25 +252,6 @@ const sectionNames = ["Context", "End Product", "Decisions", "Strategy", "Reflec
                             Limited design rules to intentionally leave room for designers to interpret freely within constraints.
                         </p>
                     </Insight>
-                </article>
-
-                <article> <!-- Selected performer teasers -->
-                    <MediaWrapper>
-                        <Columns>
-                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
-                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-musings-teaser.mp4" type="video/mp4"/>
-                            </video>
-                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
-                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-comforttone-teaser.mp4" type="video/mp4"/>
-                            </video>
-                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
-                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-tokens-teaser.mp4" type="video/mp4"/>
-                            </video>
-                            <video autoplay muted loop playsinline webkit-playsinline preload="none" width="100%">
-                                <source data-src="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/maxmic-auburnite-teaser.mp4" type="video/mp4"/>
-                            </video>
-                        </Columns>
-                    </MediaWrapper>
                 </article>
 
             </CaseStudySection>
