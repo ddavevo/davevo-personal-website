@@ -69,7 +69,7 @@ const { sectionNames } = Astro.props;
             <b>Table of Contents</b>
         </p>
         <ul>
-            {sectionNames.map((sectionName) => (
+            {sectionNames.map((sectionName: any) => (
                 <li>
                 <a href={`#${sectionName.split(" ").join("")}`}>{sectionName}</a>
                 </li>
