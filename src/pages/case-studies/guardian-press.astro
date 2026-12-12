@@ -10,7 +10,7 @@ import MediaWrapper from "../../components/MediaWrapper.astro";
 import Insight from "../../components/Insight.astro";
 import Tag from "../../components/Tag.astro";
 
-const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflection"];
+const sectionNames = ["Context", "End Product", "Problem", "Decisions", "Reflection"];
 ---
 
 <!DOCTYPE html>
@@ -277,7 +277,7 @@ const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflec
                     <Columns>
                         <div>
                             <h4>
-                                Messaging was simple, repeatable, and action-oriented 
+                                Simple, repeatable, and action-oriented 
                             </h4>
                             <MediaWrapper>
                                 <picture>
@@ -289,7 +289,7 @@ const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflec
 
                         <div>
                             <h4>
-                                Clear talking points on why it directly affected students
+                                Clear on why it directly affected students
                             </h4>
                             <MediaWrapper>
                                 <picture>
@@ -298,26 +298,10 @@ const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflec
                                 </picture>
                             </MediaWrapper>
                         </div>
-                    </Columns>
-                </article>
-
-                <article>
-                    <Columns>
-                        <div>
-                            <h4>
-                                The call-to-action was reinforced from real people and sharing
-                            </h4>
-                            <MediaWrapper>
-                                <picture>
-                                    <!-- <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/competitor-analysis-peer-orgs.webp"> -->
-                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" src="/images/key-insights-sharing.png">
-                                </picture>
-                            </MediaWrapper>
-                        </div>
 
                         <div>
                             <h4>
-                                Campaigns showed up across multiple touchpoints, not just one
+                                Campaign stretched across multiple touchpoints
                             </h4>
                             <MediaWrapper>
                                 <picture>
@@ -331,26 +315,90 @@ const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflec
             </CaseStudySection>
 
             <CaseStudySection sectionName={sectionNames[3]} num={4}> <!--  Decisions -->
-                <article class="extra-space"> <!-- Copywriting-->
-                    <h2>
-                        From message to campaign system
-                    </h2>
-                    
-                    <p class="subtitle">Copywriting</p>
+                <h2>
+                    From message to campaign system
+                </h2>
+
+                <article class="extra-space"> <!-- Design Decision #1 -->
+                    <p class="subtitle">Design Decision</p>
                     <h3>
-                        How do we distill what PRESS is all about in just a few words?
+                        Making the message recognizable in seconds
                     </h3>
+                    <picture>
+                        <!-- <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/competitor-analysis-peer-orgs.webp"> -->
+                        <img loading="lazy" alt="TODO ALT DESCRIPTION" src="/images/press-message.png">
+                    </picture>
+                    <hr>
                     <p>
-                        With journalism, the concept of free press is highly contextual and carries different meanings from person-to-person. It takes more thought to convey its universal impact on students' lives.
-                    </p>
-                    <p>
-                        Contrast this with the U-Pass campaign, where the stakes were immediately clear to everyone: "Keep transit free."
+                        Every asset was built around a repeatable call-to-action: Vote on PRESS. The focus was prioritizing key info for passersby at a glance - what was happening and what to do next.
                     </p>
                 </article>
 
+                <article class="extra-space"> <!-- Brand System -->
+                    <p class="subtitle">Brand System</p>
+                    <h3>
+                        Inspired a later project to consolidate design assets and guidelines
+                    </h3>
+
+                    <p>
+                        Around the same time, I was wrapping up a design project for our Advertising branch.
+                        With all of the discussion surrounding brand identity, I realized there was an opportunity
+                        to turn the overlap and disjointed style guides into something more cohesive.
+                    </p>
+                    <hr>
+                    
+                    <MediaWrapper>
+                        <Columns>
+                            <figure>
+                                <p class="subtitle">Color</p>
+                                <picture>
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/1-temp.png">
+                                </picture>
+                            </figure>
+
+                            <figure>
+                                <p class="subtitle">Style</p>
+                                <picture style="margin-bottom: 0;">
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/2-temp.png">
+                                </picture>
+                            </figure>
+
+                            <figure>
+                                <p class="subtitle">Layout</p>
+                                <picture style="margin-bottom: 0;">
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/3-temp.png">
+                                </picture>
+                            </figure>
+                        </Columns>
+
+                        <Columns>
+                            <figure>
+                                <p class="subtitle">Images</p>
+                                <picture>
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/4-temp.png">
+                                </picture>
+                            </figure>
+
+                            <figure>
+                                <p class="subtitle">Typography</p>
+                                <picture style="margin-bottom: 0;">
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/5-temp.png">
+                                </picture>
+                            </figure>
+
+                            <figure>
+                                <p class="subtitle">Graphics</p>
+                                <picture style="margin-bottom: 0;">
+                                    <img loading="lazy" alt="TODO ALT DESCRIPTION" data-src="/images/6-temp.png">
+                                </picture>
+                            </figure>
+                        </Columns>
+                    </MediaWrapper>
+                </article>
+
                 <article class="extra-space"> <!-- Ideation -->
-                    <p class="subtitle">Challenge</p>
-                    <h3>Early ideation</h3>
+                    <p class="subtitle">Ideation</p>
+                    <h3> How do we distill what PRESS is all about in just a few words?</h3>
                     <picture>
                         <!-- <source type="image/webp" loading="lazy" data-srcset="https://media.dave-vo.com/file/dvfolio/maximalist-magazine/competitor-analysis-peer-orgs.webp"> -->
                         <img loading="lazy" alt="TODO ALT DESCRIPTION" src="/images/copywriting-early-versions.png">
@@ -372,7 +420,6 @@ const sectionNames = ["Context", "End Product", "Research", "Decisions", "Reflec
                 </article>
 
                 <article class="extra-space"> <!-- Final copy -->
-                    <p class="subtitle">Final Iteration</p>
                     <h3>
                         A blank canvas that held its own across every touchpoint
                     </h3>
